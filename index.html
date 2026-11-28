@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#172317">
+<title>THE LABYRINTHE — Minecraft Bedrock</title>
+<style>
+:root{--green:#9bea36;--gold:#ffca45;--wood:#8b4b1f;--ink:#172317;--paper:#fff8df}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#101810;color:#f8f5e8;font-family:system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit}
+.wrap{width:min(1100px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#101810ed;border-bottom:1px solid #ffffff24;backdrop-filter:blur(8px)}
+.nav{min-height:62px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.logo{font-weight:1000;letter-spacing:1px;color:var(--green)}
+nav{display:flex;gap:16px;flex-wrap:wrap;font-size:.92rem}
+nav a{text-decoration:none;color:#e4e9d8}
+nav a:hover{color:var(--gold)}
+.hero{padding:24px 0 42px;text-align:center;background:radial-gradient(ellipse at 50% 0%,#385b27,#101810 70%)}
+.poster{display:block;width:100%;height:auto;border-radius:14px;border:3px solid #b8752c;box-shadow:0 12px 35px #0009}
+.intro{max-width:760px;margin:26px auto 0}
+.kicker{color:var(--gold);font-weight:900;letter-spacing:3px;text-transform:uppercase;font-size:.8rem}
+h1{font-size:clamp(2rem,7vw,3.8rem);line-height:1.04;margin:8px 0;color:var(--green);text-shadow:3px 4px #172317}
+.intro p{color:#e4e9d8;font-size:1.08rem}
+.button{display:inline-block;background:var(--green);color:#15200f;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:900;margin-top:8px}
+section{padding:48px 0}
+h2{font-size:clamp(1.7rem,5vw,2.5rem);margin:0 0 12px;color:var(--gold)}
+.lead{color:#d4dfce;margin-top:0}
+.panel{background:linear-gradient(145deg,#283b25,#1a291c);border:2px solid #9a622e;border-radius:12px;padding:22px;box-shadow:0 8px 20px #0005}
+.details{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:22px}
+.detail{background:#ffffff0b;border:1px solid #ffffff20;border-radius:10px;padding:16px}
+.detail strong{display:block;color:var(--green);font-size:1.05rem;margin-bottom:5px}
+.difficulty{display:inline-block;background:#8b1e19;color:white;padding:6px 12px;border-radius:6px;font-weight:1000;letter-spacing:1px}
+.rules{padding-left:22px;line-height:1.9}
+.callout{text-align:center;font-size:clamp(1.25rem,4vw,2rem);font-weight:1000;color:var(--green);padding:24px 12px}
+footer{padding:25px 0;text-align:center;border-top:1px solid #ffffff20;color:#b9c5b3;font-size:.9rem}
+@media(max-width:560px){.nav{padding:10px 0}.nav nav{gap:10px;font-size:.84rem}.hero{padding-top:14px}.poster{border-width:2px;border-radius:8px}section{padding:34px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="logo">🌳 THE LABYRINTHE</div>
+  <nav aria-label="Navigation"><a href="#accueil">Accueil</a><a href="#aventure">L'aventure</a><a href="#regles">Règles</a></nav>
+</div></header>
+<main>
+<section class="hero" id="accueil"><div class="wrap">
+  <img class="poster" src="the-labyrinthe.png" alt="Affiche de THE LABYRINTHE : un grand labyrinthe Minecraft de haies avec une sortie">
+  <div class="intro">
+    <div class="kicker">Monde Minecraft Bedrock</div>
+    <h1>THE LABYRINTHE</h1>
+    <p><strong>Une aventure où trouver la sortie est un véritable défi !</strong></p>
+    <a class="button" href="#aventure">Découvrir le défi ↓</a>
+  </div>
+</div></section>
+<section id="aventure"><div class="wrap">
+  <h2>🌳 Bienvenue dans THE LABYRINTHE !</h2>
+  <div class="panel">
+    <p>Un labyrinthe de haies de chêne rempli de fausses routes et de chemins trompeurs.</p>
+    <div class="details">
+      <div class="detail"><strong>🎯 Objectif</strong>Trouver la sortie !</div>
+      <div class="detail"><strong>⚠️ Attention</strong>Il est facile de se perdre.</div>
+      <div class="detail"><strong>🏆 Défi</strong>Que le meilleur trouve la sortie !</div>
+    </div>
+  </div>
+</div></section>
+<section id="regles"><div class="wrap">
+  <h2>📜 Règles du jeu</h2>
+  <div class="panel">
+    <p><span class="difficulty">DIFFICULTÉ : DIFFICILE</span></p>
+    <ol class="rules">
+      <li>Explore le labyrinthe.</li>
+      <li>Trouve la sortie.</li>
+      <li>Profite de l'aventure !</li>
+    </ol>
+    <p><strong>À jouer seul ou entre amis.</strong></p>
+  </div>
+  <div class="callout">💚 Bonne chance, et que le meilleur trouve la sortie ! 💚</div>
+</div></section>
+</main>
+<footer><div class="wrap">THE LABYRINTHE · Monde Minecraft Bedrock · Site de présentation non officiel</div></footer>
+</body></html>
